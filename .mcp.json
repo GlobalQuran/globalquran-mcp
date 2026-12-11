@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "globalquran": {
+      "type": "http",
+      "url": "https://mcp.globalquran.com"
+    }
+  }
+}
