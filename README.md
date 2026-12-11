@@ -26,6 +26,7 @@
 | **ChatGPT** | Settings › Apps & Connectors › turn on developer mode › add a connector with the address |
 | **VS Code** (`.vscode/mcp.json`) | `{ "servers": { "globalquran": { "type": "http", "url": "https://mcp.globalquran.com" } } }` |
 | **Cursor** (`~/.cursor/mcp.json`) | `{ "mcpServers": { "globalquran": { "url": "https://mcp.globalquran.com" } } }` |
+| **Cline** | MCP Servers › Remote Servers, add `https://mcp.globalquran.com/mcp` (Streamable HTTP), or in the Cline CLI: `cline mcp add globalquran https://mcp.globalquran.com/mcp --transport streamableHttp --yes` |
 | **Gemini CLI** | `gemini extensions install https://github.com/GlobalQuran/globalquran-mcp` |
 | **Home Assistant** | Add the address in the **Model Context Protocol** integration, so Assist can answer |
 | **Anything else** | Any MCP client that supports remote servers over Streamable HTTP |
