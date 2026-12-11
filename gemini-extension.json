@@ -1,0 +1,10 @@
+{
+  "name": "globalquran",
+  "version": "1.0.0",
+  "description": "The Quran in Arabic with translations, tafsir, transliteration and audio recitation links, from GlobalQuran.com. Read-only, no sign-in.",
+  "mcpServers": {
+    "globalquran": {
+      "httpUrl": "https://mcp.globalquran.com"
+    }
+  }
+}
