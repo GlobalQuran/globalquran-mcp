@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon-512.png" width="128" height="128" alt="Global Quran"></p>
+
 # Global Quran MCP server
 
 **Give any AI assistant the Quran.** Arabic text, about 95 translations in 41 languages, tafsir, transliteration and recitation audio, from [globalquran.com](https://globalquran.com). Free and open: there's no sign-in, it only reads, and it stores nothing.
