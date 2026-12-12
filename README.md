@@ -27,6 +27,7 @@
 | **VS Code** (`.vscode/mcp.json`) | `{ "servers": { "globalquran": { "type": "http", "url": "https://mcp.globalquran.com" } } }` |
 | **Cursor** (`~/.cursor/mcp.json`) | `{ "mcpServers": { "globalquran": { "url": "https://mcp.globalquran.com" } } }` |
 | **Cline** | MCP Servers › Remote Servers, add `https://mcp.globalquran.com/mcp` (Streamable HTTP), or in the Cline CLI: `cline mcp add globalquran https://mcp.globalquran.com/mcp --transport streamableHttp --yes` |
+| **Kiro** | [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=globalquran&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.globalquran.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D), or MCP Servers › add a remote server with `https://mcp.globalquran.com/mcp` |
 | **Gemini CLI** | `gemini extensions install https://github.com/GlobalQuran/globalquran-mcp` |
 | **Home Assistant** | Add the address in the **Model Context Protocol** integration, so Assist can answer |
 | **Anything else** | Any MCP client that supports remote servers over Streamable HTTP |
